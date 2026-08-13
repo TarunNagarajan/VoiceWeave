@@ -1,0 +1,17 @@
+[runtime]
+host = "127.0.0.1"
+port = 8765
+resume_window_ms = 10000
+privacy = "redacted"
+max_playback_ms = 400
+trace_queue_limit = 1024
+global_tool_limit = 8
+
+[providers]
+stt_delay_ms = 40
+llm_first_delta_ms = 80
+tts_first_chunk_ms = 60
+
+[security]
+server_secret_env = "VOICEWEAVE_SERVER_SECRET"
+operator_token_env = "VOICEWEAVE_OPERATOR_TOKEN"

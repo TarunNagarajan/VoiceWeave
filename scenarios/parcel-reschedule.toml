@@ -1,0 +1,30 @@
+schema_version = 1
+name = "parcel-reschedule"
+seed = 7
+description = "Two media-backed turns, barge-in, local mutation, reconnect, and handoff."
+privacy = "full"
+
+[[turn]]
+text = "Move order 31415 to Friday."
+utterance = "friday"
+speech_start_ms = 0
+speech_end_ms = 980
+
+[[turn]]
+text = "Actually, Monday."
+utterance = "monday"
+speech_start_ms = 120
+speech_end_ms = 700
+barge_in = true
+
+[[fault]]
+at_logical_ms = 1840
+target = "transport.client"
+action = "disconnect"
+duration_ms = 300
+
+[[fault]]
+after_event = "turn.cancelled"
+target = "tts.adversarial"
+action = "emit_late_frames"
+count = 5

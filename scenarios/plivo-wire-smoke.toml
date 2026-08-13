@@ -1,0 +1,5 @@
+schema_version = 1
+name = "plivo-wire-smoke"
+seed = 7
+adapter = "plivo"
+privacy = "redacted"
